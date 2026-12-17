@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="周紫玉的个人简历——法务方向，专注民商事争议解决、执行衍生、企业合规与招投标实务。华东政法大学双学士，杜伦大学国际贸易与商法硕士。">
+<meta name="theme-color" content="#16243d">
+<title>周紫玉 · 法务｜个人简历</title>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ============ 基础变量 ============ */
+:root{
+  --navy:#16243d;
+  --navy-soft:#1f3356;
+  --ink:#243044;
+  --muted:#667085;
+  --gold:#b4915a;
+  --gold-light:#d8c39a;
+  --bg:#f7f6f2;
+  --surface:#ffffff;
+  --line:#e7e3d9;
+  --radius:14px;
+  --shadow:0 12px 36px rgba(22,36,61,.07);
+  --max:1080px;
+  --serif:"Songti SC","STSong","Noto Serif SC","Source Han Serif SC",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+body{
+  margin:0;
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.75;
+  color:var(--ink);
+  background:var(--bg);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+
+/* ============ 跳转到主内容 ============ */
+.skip-link{
+  position:fixed;top:-60px;left:16px;z-index:200;
+  background:var(--navy);color:#fff;padding:10px 18px;border-radius:8px;
+  transition:top .2s ease;
+}
+.skip-link:focus{top:12px}
+
+/* ============ 滚动进度条 ============ */
+.scroll-progress{
+  position:fixed;top:0;left:0;height:3px;width:0;
+  background:linear-gradient(90deg,var(--gold),var(--gold-light));
+  z-index:120;transition:width .08s linear;
+}
+
+/* ============ 顶部导航 ============ */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,246,242,.88);
+  backdrop-filter:saturate(180%) blur(14px);
+  -webkit-backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .25s ease,box-shadow .25s ease;
+}
+.site-header.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(22,36,61,.05)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:74px}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand-mark{
+  display:grid;place-items:center;width:40px;height:40px;
+  border:1px solid var(--gold);color:var(--navy);
+  font-family:var(--serif);font-size:21px;font-weight:700;
+  border-radius:8px;line-height:1;
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.25}
+.brand-text strong{font-family:var(--serif);font-size:17px;letter-spacing:.08em;color:var(--navy)}
+.brand-text small{font-size:9px;letter-spacing:.24em;color:var(--muted)}
+.nav{display:flex;align-items:center;gap:4px}
+.nav a{
+  position:relative;padding:8px 13px;font-size:14px;color:#4c586c;
+  border-radius:8px;transition:color .2s ease,background .2s ease;white-space:nowrap;
+}
+.nav a:hover{color:var(--navy);background:rgba(22,36,61,.05)}
+.nav a.active{color:var(--navy)}
+.nav a.active::after{
+  content:"";position:absolute;left:13px;right:13px;bottom:2px;
+  height:2px;background:var(--gold);border-radius:2px;
+}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.print-btn{
+  display:inline-flex;align-items:center;gap:7px;
+  border:1px solid var(--navy);background:transparent;color:var(--navy);
+  padding:9px 15px;border-radius:8px;font-size:13px;font-weight:600;
+  transition:background .2s ease,color .2s ease,transform .2s ease;
+}
+.print-btn:hover{background:var(--navy);color:#fff;transform:translateY(-1px)}
+.print-btn svg{width:15px;height:15px;flex-shrink:0}
+.menu-toggle{
+  display:none;width:42px;height:42px;border:1px solid var(--line);
+  background:var(--surface);border-radius:8px;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--navy);border-radius:2px;transition:transform .25s ease,opacity .25s ease}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(circle at 82% 8%,rgba(180,145,90,.22),transparent 45%),var(--navy);
+}
+.hero::after{
+  content:"";position:absolute;border:1px solid rgba(216,195,154,.14);
+  width:520px;height:520px;border-radius:50%;right:-190px;top:-230px;pointer-events:none;
+}
+.hero::before{
+  content:"";position:absolute;border:1px solid rgba(216,195,154,.09);
+  width:360px;height:360px;border-radius:50%;right:-110px;bottom:-220px;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.45fr .85fr;gap:64px;align-items:center;
+  padding-block:82px 88px;
+}
+.eyebrow{
+  margin:0 0 18px;font-size:11px;letter-spacing:.3em;
+  color:var(--gold-light);text-transform:uppercase;
+}
+.hero h1{
+  margin:0;font-family:var(--serif);font-size:clamp(46px,7vw,72px);
+  line-height:1.1;letter-spacing:.06em;font-weight:600;
+}
+.hero-role{
+  margin:14px 0 0;font-size:16px;color:rgba(255,255,255,.72);
+  display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+}
+.hero-role span{
+  display:inline-block;padding:3px 13px;
+  border:1px solid rgba(216,195,154,.55);border-radius:999px;
+  color:var(--gold-light);font-size:14px;letter-spacing:.1em;
+}
+.hero-lead{
+  margin:26px 0 0;max-width:560px;font-size:17px;line-height:1.9;
+  color:rgba(255,255,255,.86);
+}
+.hero-meta{display:flex;gap:0;margin:26px 0 0;flex-wrap:wrap}
+.hero-meta span{
+  padding:0 18px;font-size:13px;color:rgba(255,255,255,.78);
+  border-left:1px solid rgba(255,255,255,.25);
+}
+.hero-meta span:first-child{padding-left:0;border-left:none}
+.hero-actions{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:12px 22px;border-radius:9px;font-size:14px;font-weight:600;
+  background:transparent;
+  transition:transform .2s ease,background .2s ease,border-color .2s ease,color .2s ease;
+}
+.btn svg{width:16px;height:16px}
+.btn-primary{background:var(--gold);color:#1a2233}
+.btn-primary:hover{background:var(--gold-light);transform:translateY(-2px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.32);color:#fff}
+.btn-ghost:hover{border-color:var(--gold-light);color:var(--gold-light);transform:translateY(-2px)}
+
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(216,195,154,.28);
+  border-radius:18px;padding:36px 32px;backdrop-filter:blur(6px);
+  -webkit-backdrop-filter:blur(6px);
+}
+.portrait{
+  width:112px;height:112px;overflow:hidden;background:#fff;
+  border:2px solid var(--gold);border-radius:12px;
+}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.hero-card-name{margin-top:22px;font-size:12px;letter-spacing:.28em;color:rgba(255,255,255,.6)}
+.hero-card-line{height:1px;background:rgba(255,255,255,.16);margin:18px 0 6px}
+.hero-card-list{list-style:none;margin:0;padding:0}
+.hero-card-list li{
+  display:flex;flex-direction:column;gap:2px;padding:13px 0;
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+.hero-card-list li:last-child{border-bottom:none;padding-bottom:0}
+.hero-card-list span{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.5)}
+.hero-card-list strong,.hero-card-list a{font-size:14px;font-weight:500;color:#fff;word-break:break-all}
+.hero-card-list a:hover{color:var(--gold-light)}
+
+/* ============ 通用区块 ============ */
+.section{padding-block:88px;scroll-margin-top:74px}
+.section:nth-of-type(even){background:var(--surface)}
+.section-head{margin-bottom:42px}
+.section-en{
+  margin:0 0 8px;font-size:11px;letter-spacing:.26em;
+  color:var(--gold);text-transform:uppercase;font-weight:700;
+}
+.section-head h2{
+  margin:0;font-family:var(--serif);font-size:clamp(28px,4vw,36px);
+  color:var(--navy);font-weight:600;letter-spacing:.04em;
+}
+.section-head .rule{display:block;width:46px;height:2px;background:var(--gold);margin-top:16px;border-radius:2px}
+
+/* 轻量入场动画：仅在 JS 可用时隐藏，无 JS 时内容照常可见 */
+html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+html.js .reveal.visible{opacity:1;transform:none}
+
+/* ============ 个人简介 ============ */
+.profile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.profile-card{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:28px 26px;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.profile-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--gold-light)}
+.profile-num{font-family:var(--serif);font-size:14px;color:var(--gold);letter-spacing:.1em}
+.profile-card h3{margin:12px 0 12px;font-size:17px;color:var(--navy)}
+.profile-card p{margin:0;font-size:14.5px;line-height:1.9;color:#4f5b70}
+
+/* ============ 时间线（工作 / 教育） ============ */
+.timeline{position:relative;padding-left:30px}
+.timeline::before{
+  content:"";position:absolute;left:6px;top:8px;bottom:8px;
+  width:1px;background:var(--line);
+}
+.timeline-item{position:relative;margin-bottom:26px}
+.timeline-item:last-child{margin-bottom:0}
+.timeline-marker{
+  position:absolute;left:-30px;top:12px;width:13px;height:13px;
+  border-radius:50%;background:var(--surface);
+  border:3px solid var(--gold);z-index:1;
+}
+.timeline-date{
+  font-size:13px;letter-spacing:.04em;color:var(--gold);
+  font-weight:700;margin-bottom:10px;
+}
+.timeline-date span{color:var(--muted);padding:0 4px;font-weight:400}
+.card{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:30px 32px;
+  transition:box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{box-shadow:var(--shadow);border-color:var(--gold-light)}
+.card-head{
+  display:flex;align-items:flex-start;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;margin-bottom:20px;
+}
+.card-head h3{margin:0;font-family:var(--serif);font-size:21px;color:var(--navy);font-weight:600}
+.card-sub{margin:5px 0 0;font-size:14px;color:var(--muted)}
+.tag{
+  display:inline-block;padding:4px 12px;border-radius:999px;
+  background:rgba(180,145,90,.1);color:#8a6c3b;
+  font-size:12px;font-weight:600;white-space:nowrap;
+}
+.detail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 30px}
+.detail h4{
+  margin:0 0 6px;font-size:14px;color:var(--navy);
+  display:flex;align-items:center;gap:8px;
+}
+.detail h4::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);flex-shrink:0}
+.detail p{margin:0;font-size:14px;line-height:1.85;color:#546074}
+.detail-full{grid-column:1 / -1}
+
+/* ============ 项目经历 ============ */
+.project-list{display:grid;gap:22px}
+.project-card{
+  background:var(--surface);border:1px solid var(--line);
+  border-left:3px solid var(--gold);border-radius:var(--radius);
+  padding:30px 32px;transition:box-shadow .25s ease,transform .25s ease;
+}
+.project-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.project-top{
+  display:flex;justify-content:space-between;align-items:flex-start;
+  gap:16px;flex-wrap:wrap;margin-bottom:18px;
+}
+.project-top h3{margin:0;font-family:var(--serif);font-size:20px;color:var(--navy);font-weight:600}
+.project-meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.project-body{display:grid;gap:14px}
+.project-row{display:grid;grid-template-columns:88px 1fr;gap:16px;align-items:start}
+.project-row .label{
+  font-size:12px;color:var(--gold);font-weight:700;letter-spacing:.08em;
+  padding-top:3px;
+}
+.project-row p{margin:0;font-size:14.5px;line-height:1.85;color:#546074}
+
+/* ============ 技能 ============ */
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skill-card{
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:26px 26px 28px;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.skill-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.skill-card h3{
+  margin:0 0 16px;font-size:16px;color:var(--navy);
+  display:flex;align-items:center;gap:10px;
+}
+.skill-card h3 svg{width:18px;height:18px;color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  padding:6px 12px;background:#f3f1ea;border:1px solid var(--line);
+  border-radius:7px;font-size:13px;color:#47536a;
+}
+.skill-note{margin:14px 0 0;font-size:12.5px;line-height:1.7;color:var(--muted)}
+
+/* ============ 荣誉证书 ============ */
+.cert-list{display:flex;flex-wrap:wrap;gap:12px}
+.cert{
+  display:flex;align-items:center;gap:10px;
+  background:var(--surface);border:1px solid var(--line);
+  border-radius:10px;padding:14px 18px;font-size:14px;color:#47536a;
+  transition:border-color .2s ease,transform .2s ease;
+}
+.cert:hover{border-color:var(--gold-light);transform:translateY(-2px)}
+.cert svg{width:17px;height:17px;color:var(--gold);flex-shrink:0}
+
+/* ============ 自我评价 ============ */
+.eval-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.eval-card{
+  border-top:2px solid var(--gold);background:var(--surface);
+  border-radius:0 0 var(--radius) var(--radius);
+  padding:26px 26px 6px;
+}
+.eval-card h3{margin:0 0 12px;font-size:16px;color:var(--navy)}
+.eval-card p{margin:0;font-size:14px;line-height:1.9;color:#546074}
+
+/* ============ 求职预期与生涯规划 ============ */
+.career-wrap{max-width:840px;margin-inline:auto}
+.career-quote{
+  position:relative;margin:0 0 38px;padding:34px 38px 34px 72px;
+  background:var(--surface);border:1px solid var(--line);
+  border-left:3px solid var(--gold);border-radius:0 var(--radius) var(--radius) 0;
+  box-shadow:var(--shadow);
+}
+.career-quote .quote-mark{
+  position:absolute;left:26px;top:12px;
+  font-family:var(--serif);font-size:58px;line-height:1;
+  color:var(--gold);opacity:.45;
+}
+.career-quote p{
+  margin:0;font-family:var(--serif);font-size:clamp(18px,2.4vw,23px);
+  line-height:1.7;color:var(--navy);font-weight:600;letter-spacing:.02em;
+}
+.career-text{border-left:1px solid var(--line);padding-left:30px}
+.career-text p{margin:0 0 22px;font-size:15.5px;line-height:2.05;color:#4f5b70}
+.career-text p:last-child{margin-bottom:0}
+@media (max-width:820px){
+  .career-quote{padding:28px 26px 28px 56px}
+  .career-quote .quote-mark{left:20px;font-size:46px}
+  .career-text{border-left:none;padding-left:0}
+}
+
+/* ============ 联系 / CTA ============ */
+.contact{background:var(--navy);color:#fff;text-align:center;scroll-margin-top:74px}
+.contact .section-en{color:var(--gold-light)}
+.contact h2{font-family:var(--serif);font-size:clamp(28px,4vw,38px);margin:0 0 16px;letter-spacing:.04em}
+.contact p{margin:0 auto;max-width:520px;color:rgba(255,255,255,.74);font-size:15px;line-height:1.9}
+.contact-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:32px 0 0;
+}
+.contact-item{
+  display:flex;align-items:center;gap:14px;width:100%;
+  padding:18px 20px;border:1px solid rgba(216,195,154,.3);border-radius:12px;
+  background:rgba(255,255,255,.05);color:#fff;text-align:left;
+  transition:background .2s ease,border-color .2s ease,transform .2s ease;
+}
+a.contact-item:hover,.js-copy:hover{background:rgba(216,195,154,.12);border-color:var(--gold-light);transform:translateY(-2px)}
+.contact-icon{
+  width:40px;height:40px;flex-shrink:0;display:grid;place-items:center;
+  border:1px solid rgba(216,195,154,.42);border-radius:9px;
+}
+.contact-icon svg{width:19px;height:19px;color:var(--gold-light)}
+.contact-info{display:flex;flex-direction:column;gap:3px;min-width:0}
+.contact-info span{font-size:11px;letter-spacing:.12em;color:rgba(255,255,255,.55)}
+.contact-info strong{font-size:15px;font-weight:500;color:#fff;word-break:break-all;line-height:1.4}
+.js-copy.copied strong{color:var(--gold-light)}
+.contact-actions{margin-top:26px}
+.contact-actions .btn-ghost:hover{color:var(--gold-light);border-color:var(--gold-light)}
+
+/* ============ 页脚 ============ */
+.site-footer{padding:26px 0;text-align:center;background:#111c30;color:rgba(255,255,255,.5);font-size:12.5px}
+.site-footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.site-footer strong{color:var(--gold-light);font-weight:600;letter-spacing:.08em}
+
+/* ============ 响应式 ============ */
+@media (max-width:1000px){
+  .hero-inner{grid-template-columns:1fr;gap:46px;padding-block:66px 72px}
+  .hero-card{max-width:520px}
+  .nav{gap:0}
+  .nav a{padding:8px 10px;font-size:13px}
+  .detail-grid,.skills-grid,.eval-grid,.profile-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:820px){
+  .container{width:min(var(--max),calc(100% - 36px))}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    display:none;flex-direction:column;align-items:stretch;gap:2px;
+    background:var(--surface);border-bottom:1px solid var(--line);
+    padding:12px 18px 18px;box-shadow:0 16px 30px rgba(22,36,61,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px;font-size:15px}
+  .nav a.active{background:rgba(180,145,90,.1)}
+  .nav a.active::after{display:none}
+  .menu-toggle{display:flex}
+  .print-btn span{display:none}
+  .print-btn{padding:10px;width:42px;justify-content:center}
+  .section{padding-block:70px}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:15px}
+  .hero-inner{padding-block:54px 60px}
+  .hero-meta span{padding:0 12px;font-size:12px}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .hero-card{padding:28px 24px}
+  .detail-grid,.skills-grid,.eval-grid,.profile-grid{grid-template-columns:1fr}
+  .card,.project-card{padding:24px 22px}
+  .project-row{grid-template-columns:1fr;gap:4px}
+  .project-row .label{padding-top:0}
+  .section-head{margin-bottom:32px}
+  .site-footer .container{justify-content:center;text-align:center}
+}
+
+/* ============ 打印样式 ============ */
+@media print{
+  @page{size:A4;margin:14mm}
+  html{scroll-behavior:auto}
+  body{background:#fff!important;color:#000!important;font-size:10.5pt;line-height:1.6}
+  .container{width:100%}
+  .skip-link,.scroll-progress,.site-header,.hero-actions,.contact-actions,.menu-toggle,.print-btn{display:none!important}
+  .reveal{opacity:1!important;transform:none!important}
+  .hero{background:#fff!important;color:#000!important;padding:0 0 16pt!important;border-bottom:2px solid #b4915a}
+  .hero::before,.hero::after{display:none}
+  .hero-inner{display:block!important;padding:0!important}
+  .hero h1,.hero-role,.hero-lead,.hero-meta,.hero-meta span,.eyebrow{color:#000!important}
+  .hero h1{font-size:28pt}
+  .hero-lead{margin-top:8pt;font-size:11pt;max-width:none}
+  .hero-meta{margin-top:8pt}
+  .hero-meta span{padding:0 12pt}
+  .hero-copy{padding-right:90pt!important}
+  .hero-card{display:block!important;position:absolute!important;right:0;top:0;background:none!important;border:none!important;padding:0!important}
+  .portrait{width:70pt!important;height:70pt!important;border:1px solid #8a6c3b!important;border-radius:6pt!important}
+  .hero-card-name,.hero-card-line,.hero-card-list{display:none!important}
+  .section{padding:18pt 0!important;background:#fff!important;break-inside:avoid}
+  .section-head{margin-bottom:12pt}
+  .section-head h2{font-size:16pt;color:#16243d!important}
+  .section-en,.timeline-date,.project-row .label{color:#8a6c3b!important}
+  .card,.project-card,.profile-card,.skill-card,.eval-card,.cert{
+    box-shadow:none!important;border-color:#ddd8cc!important;break-inside:avoid;
+  }
+  .card,.project-card{padding:12pt 14pt}
+  .detail-grid,.skills-grid,.eval-grid,.profile-grid{gap:10pt}
+  .timeline-item,.project-card{margin-bottom:10pt}
+  .contact{background:#fff!important;color:#000!important;border-top:1px solid #ddd8cc;padding:10pt 0!important}
+  .contact h2,.contact p{color:#000!important}
+  .contact-grid{grid-template-columns:1fr!important;gap:4pt;margin-top:8pt}
+  .contact-item{background:#fff!important;border:1px solid #8a6c3b!important;color:#000!important;padding:4pt 8pt!important;gap:6pt!important;transform:none!important}
+  .contact-icon{width:18pt!important;height:18pt!important;border-color:#8a6c3b!important}
+  .contact-icon svg{color:#8a6c3b!important;width:11pt!important;height:11pt!important}
+  .contact-info span,.contact-info strong{color:#000!important}
+  .contact-info strong{font-size:8pt!important;white-space:nowrap!important;word-break:normal!important}
+  .js-copy .copy-tip{display:none!important}
+  .career-quote{background:#fff!important;border-color:#ddd8cc!important;box-shadow:none!important;padding:10pt 12pt 10pt 32pt!important;margin-bottom:12pt!important}
+  .career-quote p{color:#16243d!important;font-size:12pt!important}
+  .career-quote .quote-mark{color:#8a6c3b!important;font-size:28pt!important;left:8pt!important;top:4pt!important}
+  .career-text{border-left:none!important;padding-left:0!important}
+  .career-text p{color:#000!important;font-size:10pt!important;line-height:1.7!important;margin-bottom:8pt!important}
+  .site-footer{display:none!important}
+  a{text-decoration:none!important}
+}
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">跳转到主要内容</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ 导航 ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container nav-inner">
+    <a class="brand" href="#top" aria-label="周紫玉，返回顶部">
+      <span class="brand-mark" aria-hidden="true">周</span>
+      <span class="brand-text"><strong>周紫玉</strong><small>ZIYU ZHOU</small></span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#about">个人简介</a>
+      <a href="#experience">工作经历</a>
+      <a href="#projects">项目经历</a>
+      <a href="#education">教育经历</a>
+      <a href="#skills">专业技能</a>
+      <a href="#career">生涯规划</a>
+      <a href="#contact">联系我</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="print-btn" id="printBtn" type="button" aria-label="打印简历或保存为 PDF">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+        <span>打印简历</span>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ 个人介绍区 ============ -->
+  <section class="hero" id="top" aria-labelledby="heroName">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Personal Resume</p>
+        <h1 id="heroName">周紫玉</h1>
+        <p class="hero-role">求职意向 <span>法务</span><span>律师助理</span><span>总经理助理</span></p>
+        <p class="hero-lead">法学与商法复合背景，专注民商事争议解决、执行衍生与企业合规，具备双语检索与实务沟通能力的法律服务从业者。</p>
+        <div class="hero-meta" aria-label="个人信息">
+          <span>25 岁</span><span>上海</span><span>硕士</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:zhouziyu2024sh@163.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+            联系我
+          </a>
+          <a class="btn btn-ghost" href="#experience">查看工作经历 ↓</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="个人名片">
+        <div class="portrait"><img src="avatar.png" alt="周紫玉的证件照" width="600" height="600"></div>
+        <div class="hero-card-name">ZIYU ZHOU</div>
+        <div class="hero-card-line"></div>
+        <ul class="hero-card-list">
+          <li><span>邮箱 EMAIL</span><a href="mailto:zhouziyu2024sh@163.com">zhouziyu2024sh@163.com</a></li>
+          <li><span>城市 CITY</span><strong>上海</strong></li>
+          <li><span>学历 DEGREE</span><strong>硕士 · LLM</strong></li>
+          <li><span>方向 FOCUS</span><strong>民商事争议解决 / 合规</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ 个人简介 ============ -->
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="section-en">01 / PROFILE</p>
+        <h2 id="aboutTitle">个人简介</h2>
+        <span class="rule"></span>
+      </header>
+      <div class="profile-grid">
+        <article class="profile-card reveal">
+          <div class="profile-num">01</div>
+          <h3>专业背景</h3>
+          <p>华东政法大学法学与劳动社会保障双学士，杜伦大学国际贸易与商法硕士（综合评级 Merit，毕业论文 Distinction）。兼具大陆法训练与跨境商法视野。</p>
+        </article>
+        <article class="profile-card reveal">
+          <div class="profile-num">02</div>
+          <h3>核心优势</h3>
+          <p>熟悉民商事诉讼、执行衍生、常年法顾及招投标与现场述标全流程；独立完成法律文书起草、合同审查与法规类案检索，可拆解复杂法律关系并匹配实务程序路径。</p>
+        </article>
+        <article class="profile-card reveal">
+          <div class="profile-num">03</div>
+          <h3>职业定位</h3>
+          <p>以争议解决与企业合规为核心方向，致力于在多线任务中保持稳定交付质量，为顾问单位提供逻辑清晰、可落地的法律解决方案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 工作经历 ============ -->
+  <section class="section" id="experience" aria-labelledby="expTitle">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="section-en">02 / EXPERIENCE</p>
+        <h2 id="expTitle">工作经历</h2>
+        <span class="rule"></span>
+      </header>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <div class="timeline-date">2025.10 <span>—</span> 至今</div>
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>北京中凯（上海）律师事务所</h3>
+                <p class="card-sub">律师助理 · 法律服务</p>
+              </div>
+              <span class="tag">律师助理</span>
+            </div>
+            <div class="detail-grid">
+              <div class="detail detail-full">
+                <h4>民商事争议解决</h4>
+                <p>围绕争议焦点开展法规与类案检索，撰写检索报告及诉讼策略方案；独立起草起诉状、上诉状、答辩状、反诉状、代理词、质证意见及仲裁申请书等文书；制作证据目录、时间轴及法律关系图，参与调查取证、档案调取及当事人磋商，办理立案保全送达、陪同出庭并撰写庭后补充代理意见。</p>
+              </div>
+              <div class="detail">
+                <h4>执行衍生与非诉合规</h4>
+                <p>协助处理执行异议、执行异议之诉及追加/变更被执行人等衍生程序文书与听证应对；审查起草采购、销售、租赁、框架及保密等各类商业合同，解答顾问单位股权治理、知产等日常合规咨询，出具法律意见书、律师函及催告函。</p>
+              </div>
+              <div class="detail">
+                <h4>招投标与现场述标</h4>
+                <p>拆解招标文件实质性条款与评分细则，排查废标风险；独立撰写法律服务方案、团队业绩及商务/法律偏离表等标书核心模块，统筹封标流程并参与现场述标与评委答辩。</p>
+              </div>
+              <div class="detail detail-full">
+                <h4>卷宗与知识管理</h4>
+                <p>负责全流程电子及纸质卷宗标准化归档与结案管理；协助搭建团队案例库与合同范本库，参与撰写普法实务文章及筹备专题法律讲座。</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <div class="timeline-date">2023.11 <span>—</span> 2024.05</div>
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>北京中凯（上海）律师事务所</h3>
+                <p class="card-sub">实习生 · 法律服务</p>
+              </div>
+              <span class="tag">实习</span>
+            </div>
+            <div class="detail-grid">
+              <div class="detail detail-full">
+                <h4>主要职责</h4>
+                <p>协助主办律师起草起诉状、答辩状、委托代理合同等法律文书；参与调查取证、调档、当事人会见及庭审记录与证据传递；负责日常咨询接待、卷宗归档及律所信息系统账号维护。</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <div class="timeline-date">2021.07 <span>—</span> 2021.08</div>
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>长宁区人民法院</h3>
+                <p class="card-sub">实习生 · 法律服务</p>
+              </div>
+              <span class="tag">实习</span>
+            </div>
+            <div class="detail-grid">
+              <div class="detail detail-full">
+                <h4>主要职责</h4>
+                <p>旁听民庭审，协助起草及校对相关法律文书、整理案件卷宗；随同法官外出执行，协助办理房产等涉案资产的查封、冻结、扣押工作。</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 项目经历 ============ -->
+  <section class="section" id="projects" aria-labelledby="projTitle">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="section-en">03 / PROJECTS</p>
+        <h2 id="projTitle">项目经历</h2>
+        <span class="rule"></span>
+      </header>
+
+      <div class="project-list">
+        <article class="project-card reveal">
+          <div class="project-top">
+            <h3>某连锁婚庆公司系列诉讼及原告主体变更案件</h3>
+            <div class="project-meta">
+              <span class="tag">律师助理</span>
+              <span class="timeline-date" style="margin:0">2025.01 — 至今</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-row">
+              <div class="label">案件背景</div>
+              <p>涉及针对多地关联公司的分案起诉，以及原告合伙企业注销后的诉讼主体变更。</p>
+            </div>
+            <div class="project-row">
+              <div class="label">个人职责</div>
+              <p>协助处理分案起诉与主体变更事项；针对履约证据留痕不足、票据缺失等实务问题，整理补强证据链条并配合法官沟通协调。</p>
+            </div>
+            <div class="project-row">
+              <div class="label">项目成果</div>
+              <p>推动案件顺利取得多份胜诉判决，为客户在后续破产程序中主张债权提供充分依据。</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <h3>某金融机构执行类法律服务项目招标及执行异议之诉</h3>
+            <div class="project-meta">
+              <span class="tag">律师助理</span>
+              <span class="timeline-date" style="margin:0">2026.01 — 至今</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-row">
+              <div class="label">项目背景</div>
+              <p>金融机构执行类法律服务项目的投标，以及执行标的权利归属复杂的执行异议之诉。</p>
+            </div>
+            <div class="project-row">
+              <div class="label">个人职责</div>
+              <p>负责该项目的投标标书编制；围绕执行标的复杂的权利归属问题参与讨论，作为主张标的权利一方提起执行异议之诉，负责起草起诉状、证据材料及相关文书。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 教育经历 ============ -->
+  <section class="section" id="education" aria-labelledby="eduTitle">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="section-en">04 / EDUCATION</p>
+        <h2 id="eduTitle">教育经历</h2>
+        <span class="rule"></span>
+      </header>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <div class="timeline-date">2024.09 <span>—</span> 2026.01</div>
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>杜伦大学</h3>
+                <p class="card-sub">国际贸易与商法 · 硕士 LLM</p>
+              </div>
+              <span class="tag">Merit</span>
+            </div>
+            <div class="detail-grid">
+              <div class="detail">
+                <h4>核心课程</h4>
+                <p>国际商事仲裁、公司并购、企业破产与重组、国际贸易法、商法专题。</p>
+              </div>
+              <div class="detail">
+                <h4>专业成绩</h4>
+                <p>综合评级 Merit；毕业论文获 Distinction（一等/优秀）。</p>
+              </div>
+              <div class="detail detail-full">
+                <h4>学术成果</h4>
+                <p>完成国际贸易争议解决课题研究，聚焦跨境仲裁条款效力分析。</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <span class="timeline-marker" aria-hidden="true"></span>
+          <div class="timeline-date">2020.09 <span>—</span> 2024.06</div>
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <h3>华东政法大学</h3>
+                <p class="card-sub">法学 + 劳动与社会保障 · 双学士本科</p>
+              </div>
+              <span class="tag">双学士</span>
+            </div>
+            <div class="detail-grid">
+              <div class="detail">
+                <h4>核心课程</h4>
+                <p>民法、民事诉讼法、刑法、刑事诉讼法、劳动与社会保障法、企业合规与治理、法理学、法律英语。</p>
+              </div>
+              <div class="detail">
+                <h4>专业成绩</h4>
+                <p>获思想品德奖学金、社会活动奖学金，获评校优秀学生干部。</p>
+              </div>
+              <div class="detail detail-full">
+                <h4>学术与校园经历</h4>
+                <p>担任班级团支部书记，统筹班级组织建设约 40 人，带领班级获评 2020–2021 学年校优秀团组织；入选校手球队，代表学校参加市级手球比赛并获团体二等奖。</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 专业技能 ============ -->
+  <section class="section" id="skills" aria-labelledby="skillTitle">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="section-en">05 / SKILLS</p>
+        <h2 id="skillTitle">专业技能</h2>
+        <span class="rule"></span>
+      </header>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>法律检索</h3>
+          <div class="chips"><span class="chip">北大法宝</span><span class="chip">裁判文书网</span><span class="chip">威科先行</span></div>
+          <p class="skill-note">熟练使用以上数据库开展法规与类案检索。</p>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h8M8 9h2"/></svg>文书写作</h3>
+          <div class="chips"><span class="chip">起诉状</span><span class="chip">答辩状</span><span class="chip">代理词</span><span class="chip">仲裁申请书</span></div>
+          <p class="skill-note">可独立完成常用诉讼与仲裁法律文书起草。</p>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>合同审查</h3>
+          <div class="chips"><span class="chip">销售</span><span class="chip">租赁</span><span class="chip">框架</span><span class="chip">保密</span></div>
+          <p class="skill-note">具备商业合同风险识别与条款修订能力。</p>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20"/></svg>语言能力</h3>
+          <div class="chips"><span class="chip">英语六级 CET-6</span><span class="chip">工作用语</span></div>
+          <p class="skill-note">可阅读英文法律文献与跨境法律材料，可将英语作为工作用语。</p>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>办公工具</h3>
+          <div class="chips"><span class="chip">Office 办公软件</span><span class="chip">律所案件管理系统</span></div>
+        </article>
+
+        <article class="skill-card reveal">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l3-9h12l3 9"/><path d="M3 17h18v3H3zM6.5 13h2M15.5 13h2"/></svg>驾驶技能</h3>
+          <div class="chips"><span class="chip">会开车</span><span class="chip">有车</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 荣誉证书 & 自我评价 ============ -->
+  <section class="section" id="extra" aria-labelledby="certTitle">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="section-en">06 / CERTIFICATES &amp; PROFILE</p>
+        <h2 id="certTitle">荣誉证书与自我评价</h2>
+        <span class="rule"></span>
+      </header>
+
+      <div class="cert-list reveal" style="margin-bottom:44px">
+        <div class="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>法律职业资格证书</div>
+        <div class="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>大学英语四级</div>
+        <div class="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>大学英语六级</div>
+        <div class="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>普通话二级甲等</div>
+        <div class="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>计算机二级</div>
+        <div class="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>驾驶证</div>
+      </div>
+
+      <div class="eval-grid">
+        <article class="eval-card reveal">
+          <h3>工作经验</h3>
+          <p>兼具法学与劳动保障双学士、杜伦大学国际贸易与商法硕士背景（毕业论文 Distinction），熟悉民商事诉讼、执行衍生、常年法顾及招投标与现场述标全流程，具备双语检索与实务沟通能力。</p>
+        </article>
+        <article class="eval-card reveal">
+          <h3>专业能力</h3>
+          <p>善于梳理复杂案情，推进多线任务并保证文书与方案交付质量，能够拆解复杂法律关系并匹配实务程序路径。</p>
+        </article>
+        <article class="eval-card reveal">
+          <h3>职业态度</h3>
+          <p>逻辑敏锐、自驱力强、换位思考、沟通顺畅，持续输出高质量法律文书与解决方案。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 求职预期与生涯规划 ============ -->
+  <section class="section" id="career" aria-labelledby="careerTitle">
+    <div class="container">
+      <header class="section-head reveal">
+        <p class="section-en">07 / ASPIRATIONS &amp; CAREER PLAN</p>
+        <h2 id="careerTitle">求职预期与生涯规划</h2>
+        <span class="rule"></span>
+      </header>
+      <div class="career-wrap">
+        <blockquote class="career-quote reveal">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p>成长并非放弃理想，而是学会以更扎实的能力和更成熟的方式，去接近理想。</p>
+        </blockquote>
+        <div class="career-text reveal">
+          <p>人生二十五载，始终怀着一份积极与热忱。从小就是家人的骄傲，也是能够给身边人带去能量的人。我乐观、进取，珍视承诺，也始终相信，一个人的价值不应仅由身份定义，而应由其选择、担当与行动书写。我希望自己成为一个独立而完整的人：对自己负责，对所承担的事务尽心，对他人保持善意，并尽可能创造价值。</p>
+          <p>从踏入华东政法大学的校园，到远赴杜伦求学，再到走进法律行业、投身专业学习与资格考试，这一路的经历让我逐渐完成了从懵懂青涩到理性成熟的转变。曾经的我，谈及法律，满怀对正义的朴素憧憬；如今的我，依然珍视初心，却也更加懂得规则的边界、现实的复杂，以及专业能力背后所需要的耐心、审慎与责任。成长并非放弃理想，而是学会以更扎实的能力和更成熟的方式，去接近理想。</p>
+          <p>对于职业发展的期待，我始终认为，薪酬待遇固然重要，但比起眼前的回报，我更看重专业能力的积累、认知边界的拓展，以及能够参与怎样的事务、站在怎样的视角思考问题。我期待加入一个尊重专业、重视人才、具有长期成长空间的团队，在真实的业务实践中沉淀经验，在复杂的问题中锻炼判断，在一次次责任与挑战中建立自己的专业价值。</p>
+          <p>我不畏惧起步阶段的沉淀，也愿意为长期的专业成长保持耐心。法律是一条需要时间与信念共同浇灌的道路，我愿意脚踏实地，保持谦逊，持续精进，在自己的位置上认真做事，也在更广阔的平台上不断拓展可能。</p>
+          <p>至于未来，我希望自己既有独当一面的能力，也有与优秀的人同行的幸运。愿所走之路有方向，所做之事有价值，所遇之人有共鸣。愿一路生花，也愿在漫长的职业旅途中，始终不失去对专业的敬畏、对生活的热爱，以及对自己的期待。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 联系 ============ -->
+  <section class="contact" id="contact" aria-labelledby="contactTitle">
+    <div class="container reveal">
+      <p class="section-en">08 / GET IN TOUCH</p>
+      <h2 id="contactTitle">期待与您沟通</h2>
+      <p>如对我的经历或能力有任何疑问，欢迎通过以下方式联系。简历支持一键打印或保存为 PDF。</p>
+      <div class="contact-grid">
+        <a class="contact-item" href="tel:13601712303" aria-label="拨打手机 13601712303">
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+          <span class="contact-info"><span>手机 PHONE</span><strong>13601712303</strong></span>
+        </a>
+        <a class="contact-item" href="mailto:zhouziyu2024sh@163.com" aria-label="发送邮件到 zhouziyu2024sh@163.com">
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
+          <span class="contact-info"><span>邮箱 EMAIL</span><strong>zhouziyu2024sh@163.com</strong></span>
+        </a>
+        <button class="contact-item js-copy" type="button" data-copy="zyzyzzyu19" aria-label="复制微信号 zyzyzzyu19" title="点击复制微信号">
+          <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.7 9.7 0 0 1-3.2-.5L3 21l1.6-4.8A8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4z"/></svg></span>
+          <span class="contact-info"><span>微信 WECHAT</span><strong>zyzyzzyu19</strong></span>
+        </button>
+      </div>
+      <div class="contact-actions">
+        <button class="btn btn-ghost" id="printBtnBottom" type="button">打印 / 保存为 PDF</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span><strong>周紫玉</strong> · 法务求职简历</span>
+    <span>© 2026 ZIYU ZHOU · 上海</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var header = document.getElementById('siteHeader');
+  var progress = document.getElementById('scrollProgress');
+  var nav = document.getElementById('primaryNav');
+  var menuToggle = document.getElementById('menuToggle');
+  var printTop = document.getElementById('printBtn');
+  var printBottom = document.getElementById('printBtnBottom');
+
+  /* 滚动：进度条 + 顶栏阴影 */
+  function onScroll() {
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - doc.clientHeight;
+    var ratio = max > 0 ? (window.scrollY || doc.scrollTop) / max : 0;
+    progress.style.width = (ratio * 100).toFixed(2) + '%';
+    header.classList.toggle('scrolled', (window.scrollY || doc.scrollTop) > 12);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* 移动端菜单 */
+  menuToggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      nav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', '打开导航菜单');
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('open')) {
+      nav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.focus();
+    }
+  });
+
+  /* 打印 / 保存 PDF */
+  function doPrint() { window.print(); }
+  if (printTop) printTop.addEventListener('click', doPrint);
+  if (printBottom) printBottom.addEventListener('click', doPrint);
+
+  /* 微信号：点击复制（file:// 与非安全上下文自动降级） */
+  var copyBtn = document.querySelector('.js-copy');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var wechat = copyBtn.getAttribute('data-copy');
+      var label = copyBtn.querySelector('strong');
+      var original = label.textContent;
+      function flash() {
+        label.textContent = '已复制 ✓';
+        copyBtn.classList.add('copied');
+        window.setTimeout(function () {
+          label.textContent = original;
+          copyBtn.classList.remove('copied');
+        }, 1600);
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(wechat).then(flash).catch(fallback);
+      } else {
+        fallback();
+      }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = wechat;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); flash(); } catch (e) { /* 保留原文可手动复制 */ }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links
+    .map(function (link) { return document.querySelector(link.getAttribute('href')); })
+    .filter(Boolean);
+
+  if ('IntersectionObserver' in window && sections.length) {
+    var navObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        links.forEach(function (link) {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id);
+        });
+      });
+    }, { rootMargin: '-25% 0px -65% 0px', threshold: 0 });
+    sections.forEach(function (section) { navObserver.observe(section); });
+  }
+
+  /* 轻量入场动画 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if ('IntersectionObserver' in window) {
+    var revealObserver = new IntersectionObserver(function (entries, observer) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    reveals.forEach(function (el, i) {
+      el.style.transitionDelay = Math.min(i % 3, 2) * 60 + 'ms';
+      revealObserver.observe(el);
+    });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('visible'); });
+  }
+})();
+</script>
+</body>
+</html>
